@@ -1,0 +1,39 @@
+=== Firestore Data Verification ===
+
+Connected to: investview-aeexe
+
+Roadmaps in DB: 3
+  - ID: HeHNT2250P5ZTvcCS0iF
+    userId: user_36jolC0w9oUhBVlT0Yf002vddAH
+    tech: AI/ML
+  - ID: QSKpGyFjinmkx5x3ZuPi
+    userId: user_36jolC0w9oUhBVlT0Yf002vddAH
+    tech: AI Engineering
+  - ID: iNlo3h6umrceeHMfAcpQ
+    userId: user_36jolC0w9oUhBVlT0Yf002vddAH
+    tech: AI Engineering
+
+Query for userId == user_36jolC0w9oUhBVlT0Yf002vddAH
+Matches: 3
+
+Assessments in DB: 5
+  - ID: 4kHHcClgL2ynlrINBsFN
+    user_id: user_36ezydYx7JYAWJj4Uq8FyfEorMG
+    topic: JavaScript
+    score: 0
+  - ID: 5oZD8X3qW9JfpGzQbuLu
+    user_id: user_36jolC0w9oUhBVlT0Yf002vddAH
+    topic: Python
+    score: 80
+  - ID: foHLazNndeIn1Ow1gpEH
+    user_id: user_36jolC0w9oUhBVlT0Yf002vddAH
+    topic: Python
+    score: 60
+  - ID: iaKlQgTrK2d0zPpTeIdA
+    user_id: user_36jolC0w9oUhBVlT0Yf002vddAH
+    topic: Python
+    score: 100
+  - ID: vpdg6yd79SW10ehfyTve
+    user_id: user_36jolC0w9oUhBVlT0Yf002vddAH
+    topic: Python
+    score: 100

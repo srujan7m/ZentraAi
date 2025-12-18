@@ -1,0 +1,15 @@
+{
+  "stats": {
+    "total_completed": 1,
+    "last_activity": "2025-12-14T10:00:19.802Z"
+  },
+  "history": [
+    {
+      "item_id": "l1",
+      "item_type": "lesson",
+      "title": "History of AI",
+      "completed_at": "2025-12-14T10:00:18.745Z",
+      "user_id": "user_36jolC0w9oUhBVlT0Yf002vddAH"
+    }
+  ]
+}
